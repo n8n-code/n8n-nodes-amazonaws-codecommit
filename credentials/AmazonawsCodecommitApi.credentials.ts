@@ -8,7 +8,7 @@ import type {
 export class AmazonawsCodecommitApi implements ICredentialType {
 	name = 'N8nDevAmazonawsCodecommitApi';
 
-	displayName = 'amazonaws-codecommit API';
+	displayName = 'Amazonaws Codecommit API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsCodecommit/amazonaws-codecommit.png', dark: 'file:../nodes/AmazonawsCodecommit/amazonaws-codecommit.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsCodecommitApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://codecommit.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-codecommit API server',
+			description: 'The base URL of your Amazonaws Codecommit API server',
 		},
 		{
 			displayName: 'API Key',

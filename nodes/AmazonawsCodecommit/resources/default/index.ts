@@ -2169,7 +2169,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Commit Id",
+			"displayName": "Commit ID",
 			"name": "commitId",
 			"type": "string",
 			"default": "",
@@ -2320,7 +2320,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Parent Commit Id",
+			"displayName": "Parent Commit ID",
 			"name": "parentCommitId",
 			"type": "string",
 			"default": "",
@@ -2771,7 +2771,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -3694,7 +3694,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Comment Id",
+			"displayName": "Comment ID",
 			"name": "commentId",
 			"type": "string",
 			"default": "",
@@ -3872,7 +3872,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Parent Commit Id",
+			"displayName": "Parent Commit ID",
 			"name": "parentCommitId",
 			"type": "string",
 			"default": "",
@@ -4072,7 +4072,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -4744,7 +4744,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -5108,7 +5108,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -5134,7 +5134,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Revision Id",
+			"displayName": "Revision ID",
 			"name": "revisionId",
 			"type": "string",
 			"default": "",
@@ -5360,7 +5360,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Blob Id",
+			"displayName": "Blob ID",
 			"name": "blobId",
 			"type": "string",
 			"default": "",
@@ -5584,7 +5584,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Comment Id",
+			"displayName": "Comment ID",
 			"name": "commentId",
 			"type": "string",
 			"default": "",
@@ -5734,7 +5734,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Comment Id",
+			"displayName": "Comment ID",
 			"name": "commentId",
 			"type": "string",
 			"default": "",
@@ -5984,7 +5984,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Before Commit Id",
+			"displayName": "Before Commit ID",
 			"name": "beforeCommitId",
 			"type": "string",
 			"default": "",
@@ -6010,7 +6010,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "After Commit Id",
+			"displayName": "After Commit ID",
 			"name": "afterCommitId",
 			"type": "string",
 			"default": "",
@@ -6210,7 +6210,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -6260,7 +6260,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Before Commit Id",
+			"displayName": "Before Commit ID",
 			"name": "beforeCommitId",
 			"type": "string",
 			"default": "",
@@ -6285,7 +6285,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "After Commit Id",
+			"displayName": "After Commit ID",
 			"name": "afterCommitId",
 			"type": "string",
 			"default": "",
@@ -6461,7 +6461,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Commit Id",
+			"displayName": "Commit ID",
 			"name": "commitId",
 			"type": "string",
 			"default": "",
@@ -7994,7 +7994,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -8094,7 +8094,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -8120,7 +8120,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Revision Id",
+			"displayName": "Revision ID",
 			"name": "revisionId",
 			"type": "string",
 			"default": "",
@@ -8220,7 +8220,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -8246,7 +8246,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Revision Id",
+			"displayName": "Revision ID",
 			"name": "revisionId",
 			"type": "string",
 			"default": "",
@@ -10786,7 +10786,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -10837,7 +10837,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Source Commit Id",
+			"displayName": "Source Commit ID",
 			"name": "sourceCommitId",
 			"type": "string",
 			"default": "",
@@ -10937,7 +10937,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -10988,7 +10988,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Source Commit Id",
+			"displayName": "Source Commit ID",
 			"name": "sourceCommitId",
 			"type": "string",
 			"default": "",
@@ -11291,7 +11291,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -11342,7 +11342,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Source Commit Id",
+			"displayName": "Source Commit ID",
 			"name": "sourceCommitId",
 			"type": "string",
 			"default": "",
@@ -11645,7 +11645,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -11671,7 +11671,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Revision Id",
+			"displayName": "Revision ID",
 			"name": "revisionId",
 			"type": "string",
 			"default": "",
@@ -11832,7 +11832,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Before Commit Id",
+			"displayName": "Before Commit ID",
 			"name": "beforeCommitId",
 			"type": "string",
 			"default": "",
@@ -11858,7 +11858,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "After Commit Id",
+			"displayName": "After Commit ID",
 			"name": "afterCommitId",
 			"type": "string",
 			"default": "",
@@ -12034,7 +12034,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -12086,7 +12086,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Before Commit Id",
+			"displayName": "Before Commit ID",
 			"name": "beforeCommitId",
 			"type": "string",
 			"default": "",
@@ -12112,7 +12112,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "After Commit Id",
+			"displayName": "After Commit ID",
 			"name": "afterCommitId",
 			"type": "string",
 			"default": "",
@@ -12439,7 +12439,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Comment Id",
+			"displayName": "Comment ID",
 			"name": "commentId",
 			"type": "string",
 			"default": "",
@@ -12707,7 +12707,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Parent Commit Id",
+			"displayName": "Parent Commit ID",
 			"name": "parentCommitId",
 			"type": "string",
 			"default": "",
@@ -13789,7 +13789,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Comment Id",
+			"displayName": "Comment ID",
 			"name": "commentId",
 			"type": "string",
 			"default": "",
@@ -14041,7 +14041,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -14218,7 +14218,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -14244,7 +14244,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Revision Id",
+			"displayName": "Revision ID",
 			"name": "revisionId",
 			"type": "string",
 			"default": "",
@@ -14380,7 +14380,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -14506,7 +14506,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",
@@ -14642,7 +14642,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Pull Request Id",
+			"displayName": "Pull Request ID",
 			"name": "pullRequestId",
 			"type": "string",
 			"default": "",

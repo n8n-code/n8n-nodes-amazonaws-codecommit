@@ -53,9 +53,88 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post associate approval rule template with repository, Post batch associate approval rule template with repositories, Post batch describe merge conflicts, Post batch disassociate approval rule template from repositories, Post batch get commits, Post batch get repositories, Post create approval rule template, Post create branch, Post create commit, Post create pull request, Post create pull request approval rule, Post create repository, Post create unreferenced merge commit, Post delete approval rule template, Post delete branch, Post delete comment content, Post delete file, Post delete pull request approval rule, Post delete repository, Post describe merge conflicts, Post describe pull request events, Post disassociate approval rule template from repository, Post evaluate pull request approval rules, Post get approval rule template, Post get blob, Post get branch, Post get comment, Post get comment reactions, Post get comments for compared commit, Post get comments for pull request, Post get commit, Post get differences, Post get file, Post get folder, Post get merge commit, Post get merge conflicts, Post get merge options, Post get pull request, Post get pull request approval states, Post get pull request override state, Post get repository, Post get repository triggers, Post list approval rule templates, Post list associated approval rule templates for repository, Post list branches, Post list pull requests, Post list repositories, Post list repositories for approval rule template, Post list tags for resource, Post merge branches by fast forward, Post merge branches by squash, Post merge branches by three way, Post merge pull request by fast forward, Post merge pull request by squash, Post merge pull request by three way, Post override pull request approval rules, Post comment for compared commit, Post comment for pull request, Post comment reply, Post put comment reaction, Post put file, Post put repository triggers, Post tag resource, Post test repository triggers, Post untag resource, Post update approval rule template content, Post update approval rule template description, Post update approval rule template name, Post update comment, Post update default branch, Post update pull request approval rule content, Post update pull request approval state, Post update pull request description, Post update pull request status, Post update pull request title, Post update repository description, Post update repository name |
+<details>
+<summary><b>Default</b> (77 operations)</summary>
+
+- Post Associate Approval Rule Template With Repository
+- Post Batch Associate Approval Rule Template With Repositories
+- Post Batch Describe Merge Conflicts
+- Post Batch Disassociate Approval Rule Template From Repositories
+- Post Batch Get Commits
+- Post Batch Get Repositories
+- Post Create Approval Rule Template
+- Post Create Branch
+- Post Create Commit
+- Post Create Pull Request
+- Post Create Pull Request Approval Rule
+- Post Create Repository
+- Post Create Unreferenced Merge Commit
+- Post Delete Approval Rule Template
+- Post Delete Branch
+- Post Delete Comment Content
+- Post Delete File
+- Post Delete Pull Request Approval Rule
+- Post Delete Repository
+- Post Describe Merge Conflicts
+- Post Describe Pull Request Events
+- Post Disassociate Approval Rule Template From Repository
+- Post Evaluate Pull Request Approval Rules
+- Post Get Approval Rule Template
+- Post Get Blob
+- Post Get Branch
+- Post Get Comment
+- Post Get Comment Reactions
+- Post Get Comments For Compared Commit
+- Post Get Comments For Pull Request
+- Post Get Commit
+- Post Get Differences
+- Post Get File
+- Post Get Folder
+- Post Get Merge Commit
+- Post Get Merge Conflicts
+- Post Get Merge Options
+- Post Get Pull Request
+- Post Get Pull Request Approval States
+- Post Get Pull Request Override State
+- Post Get Repository
+- Post Get Repository Triggers
+- Post List Approval Rule Templates
+- Post List Associated Approval Rule Templates For Repository
+- Post List Branches
+- Post List Pull Requests
+- Post List Repositories
+- Post List Repositories For Approval Rule Template
+- Post List Tags For Resource
+- Post Merge Branches By Fast Forward
+- Post Merge Branches By Squash
+- Post Merge Branches By Three Way
+- Post Merge Pull Request By Fast Forward
+- Post Merge Pull Request By Squash
+- Post Merge Pull Request By Three Way
+- Post Override Pull Request Approval Rules
+- Post Comment For Compared Commit
+- Post Comment For Pull Request
+- Post Comment Reply
+- Post Put Comment Reaction
+- Post Put File
+- Post Put Repository Triggers
+- Post Tag Resource
+- Post Test Repository Triggers
+- Post Untag Resource
+- Post Update Approval Rule Template Content
+- Post Update Approval Rule Template Description
+- Post Update Approval Rule Template Name
+- Post Update Comment
+- Post Update Default Branch
+- Post Update Pull Request Approval Rule Content
+- Post Update Pull Request Approval State
+- Post Update Pull Request Description
+- Post Update Pull Request Status
+- Post Update Pull Request Title
+- Post Update Repository Description
+- Post Update Repository Name
+
+</details>
 
 ---
 

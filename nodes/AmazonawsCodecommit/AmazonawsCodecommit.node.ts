@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsCodecommit implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-codecommit',
+		displayName: 'Amazonaws Codecommit',
 		name: 'N8nDevAmazonawsCodecommit',
 		icon: { light: 'file:./amazonaws-codecommit.png', dark: 'file:./amazonaws-codecommit.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'AWS CodeCommit This is the AWS CodeCommit API Reference. This reference provides descriptions of the operations and data types for AWS CodeCommit API along with usage..',
-		defaults: { name: 'amazonaws-codecommit' },
+		description: 'AWS CodeCommit API Reference: operations, data types, usage.',
+		defaults: { name: 'Amazonaws Codecommit' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
